@@ -23,7 +23,7 @@ kotlinMetadataJvm = { module = "org.jetbrains.kotlin:kotlin-metadata-jvm", versi
 kotlinxCoroutines = "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0"
 
 androidxActivity = "androidx.activity:activity-compose:1.13.0"
-androidxCore = "androidx.core:core-ktx:1.19.1"
+androidxCore = "androidx.core:core-ktx:1.20.0"
 androidxCoreSplash = "androidx.core:core-splashscreen:1.2.0"
 androidxNavigation3Runtime = { module = "androidx.navigation3:navigation3-runtime", version.ref = "nav3" }
 androidxNavigation3Ui = { module = "androidx.navigation3:navigation3-ui", version.ref = "nav3" }
